@@ -158,7 +158,7 @@ Defaults and ranges (L = live, C = create-only):
 | `weather.dampChance` / `wetChance` | 0.25 / 0.15 | 0..1 (sum at most 1) | L |
 | `weather.dampGrip` / `wetGrip` / `wetDrag` | 0.85 / 0.7 / 1 | 0.1..1.5 / 0.1..1.5 / 0.1..3 | L |
 | `sim.tickHz` | 60 | 20..240 | C |
-| `sim.maxSeconds` | 60 | 5..600 | L |
+| `sim.maxSeconds` | 180 | 5..600 | L |
 | `sim.stallSeconds` | 5 | 1..60 | L |
 | `sim.crashEndsRun` | true | | L |
 | `sim.rays` | 7 | 3..21, odd | C |

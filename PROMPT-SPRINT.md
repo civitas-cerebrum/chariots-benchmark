@@ -96,7 +96,7 @@ Defaults and ranges (L = live, C = create-only):
 | `phase.generatorMinGens` / `generatorMaxGens` | 6 / 25 | 1..1000 / 1..10000 | L |
 | `phase.fallbackGens` | 10 | 1..100 | L |
 | `sim.tickHz` | 60 | 20..240 | C |
-| `sim.maxSeconds` | 60 | 5..600 | L |
+| `sim.maxSeconds` | 180 | 5..600 | L |
 | `sim.stallSeconds` | 5 | 1..60 | L |
 | `sim.crashEndsRun` | true | | L |
 | `sim.rays` | 7 | 3..21, odd | C |

@@ -140,7 +140,7 @@ The run itself is reported beside the verdicts (finished or not, wall time, toke
 
 | # | Criterion | Type | How to check |
 |---|---|---|---|
-| T2-21 | Defaults match the specification: `get` returns the specified default for each of `racer.population` (50), `racer.elites` (5), `racer.hidden` (12,8), `generator.population` (20), `phase.racerMinGens` (30), `phase.racerMaxGens` (150), `phase.generatorMaxGens` (25), `migration.interval` (30), `sim.maxSeconds` (60), `car.enginePower` (30), `track.wMax` (22). | Measured | Run `get <key>` for each. |
+| T2-21 | Defaults match the specification: `get` returns the specified default for each of `racer.population` (50), `racer.elites` (5), `racer.hidden` (12,8), `generator.population` (20), `phase.racerMinGens` (30), `phase.racerMaxGens` (150), `phase.generatorMaxGens` (25), `migration.interval` (30), `sim.maxSeconds` (180), `car.enginePower` (30), `track.wMax` (22). | Measured | Run `get <key>` for each. |
 | T2-22 | Further defaults match: `benchmark.every` 10, `benchmark.tracks` 4, `generator.targetShare` 0.3, `generator.sampleElites` 2, `generator.minCounterTurn` 0.4, `sim.rays` 7, `sim.checkpointSpacing` 20, `track.lengthMin` 600, `track.lengthMax` 1100. | Measured | Run `get <key>` for each. |
 | T2-23 | Island defaults match: Glacis 12 / 0.008, Mire 28 / 0.020, Apex 45 / 0.004, Dune 18 / 0.014, Zephyr 30 / 0.005, Sanctum 26 / 0.010 (traction / drag), and island 5 is marked as the god-gene island. | Measured | `get islands.<i>.traction` and `.drag` for i = 0..5; `status` shows `Sanctum*`. |
 | T2-24 | `chariots settings <scope>` lists the keys of that scope with value, default, range, live or create mode and a description. | Measured | Run `settings racer`, `settings phase`, `settings migration`. |

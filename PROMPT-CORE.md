@@ -136,7 +136,7 @@ Defaults and ranges (L = live, C = create-only):
 | `migration.hybrids` | 4 | 0..20 | L |
 | `migration.hybridsOnlyIfPrevail` | false | | L |
 | `sim.tickHz` | 60 | 20..240 | C |
-| `sim.maxSeconds` | 60 | 5..600 | L |
+| `sim.maxSeconds` | 180 | 5..600 | L |
 | `sim.stallSeconds` | 5 | 1..60 | L |
 | `sim.crashEndsRun` | true | | L |
 | `sim.rays` | 7 | 3..21, odd | C |
